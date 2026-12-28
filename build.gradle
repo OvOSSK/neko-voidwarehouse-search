@@ -1,5 +1,5 @@
 plugins { id 'fabric-loom' version '1.5.8' }
-version = '0.5.9-mc1.20.1'
+version = '0.5.9.1-mc1.20.1'
 group = 'neko'
 base { archivesName = 'neko-voidwarehouse-search' }
 repositories { maven { url 'https://api.modrinth.com/maven' };  maven { url 'https://masa.dy.fi/maven' }; mavenCentral() }

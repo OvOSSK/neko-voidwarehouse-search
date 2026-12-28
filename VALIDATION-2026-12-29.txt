@@ -1,0 +1,14 @@
+2026-12-29 / Minecraft 1.20.1 Fabric
+Neko Client 0.5.9.1 / Fabric 1.20.1
+Java 17, Gradle 8.5, Loom 1.5.8. Build passed, 13 JUnit tests passed.
+
+Isolated single-player test using the remapped release JARs
+Fabric Loader 0.20.1, Fabric API 0.92.12, Carpet 1.4.112, MaLiLib 0.16.3,
+Litematica 0.15.4 and Tweakeroo 0.17.1.
+Neko 1.0.19, Neko Client 0.5.9.1 and Hana 0.7.2.1-hana-neko.4.
+
+- Opened the warehouse and confirmed that the search box was visible.
+- A query with no matches hid stored items. Clearing it restored the list.
+- Set the warehouse key to F7 in the config and verified the keybind in
+  MaLiLib's active key map after closing the screen, without a restart.
+Remote servers and non-default input methods were not tested.

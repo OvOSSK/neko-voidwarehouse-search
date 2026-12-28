@@ -1,6 +1,6 @@
 # Neko Client
 
-本分支由 **OvOSSK** 移植到 **Minecraft 1.20.1 Fabric**，同步上游 0.5.9。原作者 Akirono 的署名和 MIT 许可保留。
+本分支由 **OvOSSK** 移植到 **Minecraft 1.20.1 Fabric**，基于[上游 0.5.9](https://github.com/YoshinoShizuka/neko-client/commit/35a0f3de92628f6471110340257dac1c007c7808)。本次移植版为 0.5.9.1，修复了改键后需要重启游戏的问题。原作者 Akirono 的署名和 MIT 许可保留。
 [![许可证](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)](LICENSE) [![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-2ea043?style=flat-square&logo=minecraft&logoColor=white)](https://github.com/OvOSSK/neko-voidwarehouse-search) [![侧别](https://img.shields.io/badge/side-%E7%BA%AF%E5%AE%A2%E6%88%B7%E7%AB%AF-2563EB?style=flat-square)](https://github.com/OvOSSK/neko-voidwarehouse-search)
 
 面向 Fabric 的客户端增强，把「虚空仓库」那面 6 行原版大箱子变成能搜索、能整格取货、能记配方、能投影填充的工作台。纯客户端实现，服务端 GUI 一个字节都不改，纯原版客户端零感知。
@@ -36,7 +36,7 @@
 
 仅支持 **Minecraft 1.20.1 Fabric**。需要 Java 17、Fabric Loader 0.16.14 或更新版本，以及 1.20.1 对应的 Fabric API。
 
-MaLiLib 使用 0.16.3；投影相关功能另需 Litematica 0.15.4。仓库功能请搭配本 fork 的 Neko 主模组 1.0.18-mc1.20.1。
+MaLiLib 使用 0.16.3；投影相关功能另需 Litematica 0.15.4。仓库功能请搭配本 fork 的 Neko 主模组 1.0.19-mc1.20.1。
 
 ## 热键
 
@@ -58,7 +58,7 @@ MaLiLib 使用 0.16.3；投影相关功能另需 Litematica 0.15.4。仓库功�
 ## 安装
 
 1. 装 Fabric Loader + Fabric API + **MaLiLib**（同版本）。
-2. 将 `neko-voidwarehouse-search-0.5.9-mc1.20.1.jar` 放进 `mods/`，删除旧的 0.1.1 搜索附加模组 JAR，不能同时安装。模组名称已随上游改为 Neko Client，mod id 为 `neko_client`。
+2. 将 `neko-voidwarehouse-search-0.5.9.1-mc1.20.1.jar` 放进 `mods/`，替换旧版搜索附加或 Neko Client，仅保留一份 JAR。模组名称已随上游改为 Neko Client，mod id 为 `neko_client`。
 3. 需要搜索 / 取满 / 配方本 / 快速丢弃时，服务端装 `carpet-Neko-Addition` 并打开相关规则。
 
 ## 构建
@@ -69,11 +69,11 @@ MaLiLib 使用 0.16.3；投影相关功能另需 Litematica 0.15.4。仓库功�
 .\gradlew.bat build
 ```
 
-Linux/macOS 使用 `./gradlew build`。产物位于 `build/libs/`，安装不带 `sources` 的 JAR。修改说明见 [PORT-NOTICE.txt](PORT-NOTICE.txt)，测试范围见 [验证记录](VALIDATION-2026-11-22.txt)。
+Linux/macOS 使用 `./gradlew build`。产物位于 `build/libs/`，安装不带 `sources` 的 JAR。修改说明见 [PORT-NOTICE.txt](PORT-NOTICE.txt)，测试范围见 [验证记录](VALIDATION-2026-12-29.txt)。
 
 ## 兼容性
 
-仓库功能请与主模组 1.0.18-mc1.20.1 一起更新；同时使用 Hana 时更新到 hana-neko.2。没装服务端主模组时，仓库相关功能自动隐藏。
+仓库功能请与主模组 1.0.19-mc1.20.1 一起更新；同时使用 Hana 时更新到 hana-neko.4。没装服务端主模组时，仓库相关功能自动隐藏。
 
 客户端必须安装 MaLiLib。Litematica 为可选依赖；1.20.1 没有合成器方块，相应操作不适用。旧版 Litematica 没有上游新版的 Servux 容器缓存接口，多人容器数据未知时不按空库存处理。
 
